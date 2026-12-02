@@ -1,0 +1,90 @@
+ATELIER GUITARE v2 — GUIDE PORTABLE (ANDROID, IPHONE & PC)
+============================================================
+
+1. FICHIERS DU DOSSIER
+----------------------
+- Atelier-Ajustement-Guitare-v2.html : Version 2 complète et autonome (recommandée).
+- Atelier-Ajustement-Guitare.html    : Sauvegarde de la version 1.
+- LISEZMOI-Android.txt               : Ce guide d'utilisation multi-plateforme.
+
+
+2. UTILISATION SUR ANDROID (100 % HORS-LIGNE)
+---------------------------------------------
+1. Copiez "Atelier-Ajustement-Guitare-v2.html" dans "Téléchargements" ou
+   "Documents" sur votre appareil Android.
+2. Ouvrez le fichier depuis votre gestionnaire de fichiers ("Files") avec
+   Chrome (ou Brave / Firefox / Edge).
+3. Dans Chrome : menu (⋮) -> "Ajouter à l'écran d'accueil" pour y accéder
+   d'un toucher à l'établi.
+
+
+3. UTILISATION SUR IPHONE / IPAD (iOS)
+--------------------------------------
+IMPORTANT : Sur iPhone, si vous touchez un fichier .html directement dans
+l'app "Fichiers" d'Apple, iOS ouvre un aperçu rapide (Quick Look) qui
+désactive le JavaScript par sécurité. Pour profiter de toute l'application,
+utilisez l'une des deux méthodes suivantes :
+
+Option 1 — Recommandée (App plein écran + Accordeur Micro + Écran allumé) :
+1. Déposez "Atelier-Ajustement-Guitare-v2.html" sur un hébergement HTTPS
+   privé ou gratuit (ex. Netlify Drop, GitHub Pages, Cloudflare Pages).
+2. Ouvrez l'adresse HTTPS dans Safari sur iPhone.
+3. Touchez l'icône "Partager" (carré avec flèche vers le haut) ->
+   "Sur l'écran d'accueil".
+4. Une fois ouverte une première fois, la page reste exploitable rapidement,
+   supporte le maintien d'écran (iOS 16.4+), l'accordeur microphone et
+   l'export vers Fichiers / iCloud Drive.
+
+Option 2 — 100 % local sans Internet sur iPhone :
+1. Copiez "Atelier-Ajustement-Guitare-v2.html" dans l'app iOS gratuite
+   "Documents by Readdle" ou "HTML Viewer Q" (disponibles sur l'App Store).
+2. Ouvrez-le dans cette application : toutes les calculatrices, profils,
+   checklists, notes de référence audio, minuteurs et le manuel complet
+   fonctionnent hors-ligne (seul le microphone reste réservé au HTTPS).
+
+Astuces iPhone intégrées dans l'app :
+- Export JSON / CSV : utilise la feuille de partage native iOS ("Enregistrer
+  dans Fichiers", iCloud ou AirDrop) et dispose d'un mode de secours
+  "Copier / Coller JSON" dans Guitares -> Sauvegarde & Sync.
+- Saisie numérique : les champs acceptent indifféremment la virgule (,)
+  et le point (.) du clavier français iOS sans zoom automatique de Safari.
+
+
+4. NOUVEAUTÉS v2 : PROFILS, SAUVEGARDES & MANUEL INTÉGRÉ
+--------------------------------------------------------
+- Onglet "Guitares" :
+  * Profils complets par guitare/basse (marque, diapason, rayon, clé truss
+    rod, finition, micros, tirant, âge des cordes, mesures personnelles).
+  * Bouton "Activer" : synchronise Calculatrice, Tension des cordes,
+    Checklist propre à l'instrument, Truss Rod, Accordage, Micros et Finition.
+  * Onglet "Sauvegarde & Sync" : export/import JSON global (Fusionner ou
+    Remplacer) entre Android, iPhone et PC.
+
+- Onglet "Mesures" :
+  * Calculatrice officielle, Calculateur de Tension des Cordes (Loi de
+    Mersenne + comparateur A vs B), hauteurs cibles au sillet de tête
+    (1re frette), Sillet acoustique 2×, Rayon composé, Diapason, Convertisseur.
+
+- Onglet "Atelier" :
+  * Truss Rod (71 modèles + simple/double action), Accordeur & Intonation,
+    Micros (alerte Stratitis + comparateur dB), Évaluateur d'Humidité (% HR),
+    Sécurité Finition, Minuteurs (30 s / 15 min centrés en haut) et Outils.
+
+- Onglet "Labo" (Nouveauté Électronique & Pédales) :
+  * Câblage & Schémas : codes couleur 4 fils (Duncan, DiMarzio, Gibson,
+    Fender, Vintage 2 fils), guide 250k/500k/courbes A vs B, Treble Bleed,
+    50s Wiring et 7 schémas SVG (Split, Série/Parallèle, Hors-Phase,
+    Gilmour 7 sons, Blender, Jimmy Page).
+  * Labo Virtuel RLC : assemblez virtuellement micro, bobinage, pots,
+    condensateur et câble avec courbe Bode temps réel + essai audio.
+  * Pédales & Effets : simulateur audio en direct (diodes Si/Ge/LED,
+    filtres, Phaser, Chorus, Delay, Compresseur), illustrations de boîtiers
+    et bibliothèque de 18 pédales mythiques avec schémas électroniques et
+    valeurs exactes de mods DIY (TS9/808, SD-1, Klon, BD-2, OCD, DS-1, RAT,
+    Distortion+, MT-2, Big Muff, Fuzz Face, Tone Bender MkII, Cry Baby Wah,
+    Phase 90, CE-2 Chorus, Carbon Copy, Dyna Comp, Micro Amp).
+
+- Onglet "Manuel" :
+  * Encyclopédie complète en un seul document (7 parties, 21 chapitres
+    originaux) avec Table des matières, recherche plein texte avec
+    surlignage, favoris (★), liens vers les outils et impression/PDF.
